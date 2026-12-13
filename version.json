@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.5.1/app-arm64-v8a-release.apk",
-  "notes": "إصلاح الشريط السفلي اللي كان بيغطي الشاشة\nتفاصيل التحديث بقت قايمة مرقمة"
+  "versionCode": 10,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.5.2/app-arm64-v8a-release.apk",
+  "notes": "إصلاح شكل الكروت والنصوص اللي مش باينة\nاختيار الملف بقى جوه العملية نفسها\nزرار الماسح طالع فوق الشريط"
 }
