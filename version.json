@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.6.1/app-arm64-v8a-release.apk",
-  "notes": "إصلاح كشف حواف الماسح الحي\nأدوات جديدة لصفحات PDF والباركود\nتحسينات في الواجهة واللغة"
+  "versionCode": 15,
+  "versionName": "1.6.2",
+  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.6.2/app-arm64-v8a-release.apk",
+  "notes": "إصلاح مسافات الأدوات\nالحد المجاني اليومي\nتحسين ضغط PDF"
 }
