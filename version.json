@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.4",
-  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.5.4/app-arm64-v8a-release.apk",
-  "notes": "قص الماسح الحر بأربع نقط\nالحفظ في فولدر Toolva في التنزيلات\nإصلاحات الماسح والملفات والضغط"
+  "versionCode": 13,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.6.0/app-arm64-v8a-release.apk",
+  "notes": "الماسح الحي بكاميرا جوه التطبيق\nكشف حواف وتصوير تلقائي\nصفحات متتالية وفلاش"
 }
