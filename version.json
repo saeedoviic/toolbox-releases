@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.6.2",
-  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.6.2/app-arm64-v8a-release.apk",
-  "notes": "إصلاح مسافات الأدوات\nالحد المجاني اليومي\nتحسين ضغط PDF"
+  "versionCode": 16,
+  "versionName": "1.6.3",
+  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.6.3/app-arm64-v8a-release.apk",
+  "notes": "الدفع عبر Polar خارج مصر\nتفعيل Pro واستعادة الشراء\nسلاسة وسرعة أفضل"
 }
