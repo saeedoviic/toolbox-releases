@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
+  "versionCode": 25,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.0.1/app-arm64-v8a-release.apk",
-  "notes": "تحسين الأداء والسرعة\nمؤشر تقدم حقيقي وإلغاء فوري"
+  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.0.2/app-arm64-v8a-release.apk",
+  "notes": "إصلاح الإعلان المكافئ"
 }
