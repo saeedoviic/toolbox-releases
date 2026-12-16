@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
+  "versionCode": 24,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.0.0/app-arm64-v8a-release.apk",
-  "notes": "الإصدار الأول من Toolva\nضغط PDF بثلاثة مستويات\nضغط المجلدات ZIP"
+  "apkUrl": "https://github.com/saeedoviic/toolbox-releases/releases/download/v1.0.1/app-arm64-v8a-release.apk",
+  "notes": "تحسين الأداء والسرعة\nمؤشر تقدم حقيقي وإلغاء فوري"
 }
